@@ -21,6 +21,7 @@ export type Database = {
           feedback_text: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           emoji: string
@@ -48,6 +49,7 @@ export type Database = {
           treatment_start_date: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           deleted_at?: string | null
@@ -81,6 +83,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           full_name: string
@@ -104,6 +107,7 @@ export type Database = {
           patient_id: string
           session_date: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           deleted_at?: string | null
@@ -137,6 +141,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
