@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Public access to patient photos" ON storage.objects;
